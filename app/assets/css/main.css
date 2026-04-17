@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: 'Public Sans', sans-serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+
+    /* nuxt ui overrides */
+    --ui-header-height: 8rem;
+    --ui-radius: 0.25rem;
+    --ui-container: 80rem;
+    --ui-primary: #ffffff;
+    --ui-bg: #ffffff;
+    --ui-bg-elevated: rgba(255, 255, 255, 0.1);
+    --ui-border: var(--border);
+    --tw-ring-color: var(--border);
+
+    --header-bg: rgba(7, 42, 108, 1);
+
+    --border: #ececec;
+  }
+
+  .dark {
+    color-scheme: dark;
+
+    /* nuxt ui overrides */
+    --ui-primary: #ffffff;
+    --ui-bg: #161618;
+    --ui-bg-elevated: rgba(255, 255, 255, 0.1);
+    --ui-border: var(--border);
+    --tw-ring-color: var(--border);
+
+    --header-bg: rgba(7, 42, 108, 1);
+
+    --border: #202127;
+  }
+}
