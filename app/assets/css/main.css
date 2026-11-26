@@ -17,11 +17,17 @@
     --ui-bg: #ffffff;
     --ui-bg-elevated: rgba(255, 255, 255, 0.1);
     --ui-border: var(--border);
+    --ui-text-muted: var(--text-muted);
+    --ui-text-dimmed: var(--text-dimmed);
+    --ui-text-highlighted: var(--text-dimmed);
     --tw-ring-color: var(--border);
 
     --header-bg: rgba(7, 42, 108, 1);
 
+    --text-muted: #b3bed4;
+    --text-dimmed: #b3bed4;
     --border: #ececec;
+    --separator: #b3bed4;
   }
 
   .dark {
@@ -32,10 +38,16 @@
     --ui-bg: #161618;
     --ui-bg-elevated: rgba(255, 255, 255, 0.1);
     --ui-border: var(--border);
+    --ui-text-muted: var(--text-muted);
+    --ui-text-dimmed: var(--text-dimmed);
+    --ui-text-highlighted: var(--text-dimmed);
     --tw-ring-color: var(--border);
 
     --header-bg: rgba(7, 42, 108, 1);
 
+    --text-muted: #b3bed4;
+    --text-dimmed: #b3bed4;
     --border: #202127;
+    --separator: #b3bed4;
   }
 }
