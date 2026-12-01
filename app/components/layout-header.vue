@@ -1,13 +1,17 @@
 <template>
   <UHeader
-    class="bg-(--header-bg)"
-    :ui="{ root: 'bg-(--header-bg) text-(--header-text)!',
-    content: '',
-    header: 'bg-(--header-bg)' }"
+    class="glass-header"
+    :ui="{ root: 'glass-header text-(--header-text)!',
+           content: '',
+           header: 'glass-header' }"
   >
     <template #left>
       <NuxtLink to="/home">
-        <img src="/logotype.webp" alt="Blohm Fastighets AB" class="w-60" />
+        <img
+          src="/logotype.svg"
+          alt="Blohm Fastighets AB"
+          class="w-60 text-white"
+        >
       </NuxtLink>
     </template>
 
@@ -24,7 +28,7 @@
         :ui="{ border: 'border-(--separator) rounded-xs' }"
       />
 
-      <UColorModeSwitch :class="{ cursor: 'pointer' }" />
+      <UColorModeSwitch :ui="{ base: 'cursor-pointer' }" />
     </template>
 
     <template #toggle="{ open, toggle, ui }">
@@ -33,6 +37,7 @@
         variant="ghost"
         color="primary"
         square
+        :ui="{ base: 'cursor-pointer' }"
         :class="ui.toggle({ toggleSide: 'right' })"
         @click="toggle"
       >
@@ -81,65 +86,69 @@
     </template>
 
     <template #body>
-      <UNavigationMenu :items="items" orientation="vertical" class="-mx-2.5" />
+      <UNavigationMenu
+        :items="items"
+        orientation="vertical"
+        class="-mx-2.5"
+      />
     </template>
   </UHeader>
 </template>
 
 <script setup lang="ts">
-import { motion } from "motion-v";
-import type { VariantType } from "motion-v";
-import type { NavigationMenuItem } from "@nuxt/ui";
+import { motion } from 'motion-v'
+import type { VariantType } from 'motion-v'
+import type { NavigationMenuItem } from '@nuxt/ui'
 
-const route = useRoute();
+const route = useRoute()
 
 const items = computed<NavigationMenuItem[]>(() => [
   {
-    label: "Hem",
-    to: "/home",
-    icon: "i-lucide-house",
-    active: route.path.startsWith("/home"),
+    label: 'Hem',
+    to: '/home',
+    icon: 'i-lucide-house',
+    active: route.path.startsWith('/home')
   },
   {
-    label: "Fastigheter",
-    to: "/real-estates",
-    icon: "i-lucide-warehouse",
-    active: route.path.startsWith("/real-estates"),
+    label: 'Fastigheter',
+    to: '/real-estates',
+    icon: 'i-lucide-warehouse',
+    active: route.path.startsWith('/real-estates')
   },
   {
-    label: "Personal",
-    to: "/staff",
-    icon: "i-lucide-users-round",
-    active: route.path.startsWith("/staff"),
+    label: 'Personal',
+    to: '/staff',
+    icon: 'i-lucide-users-round',
+    active: route.path.startsWith('/staff')
   },
   {
-    label: "Kontakt",
-    to: "/contact",
-    icon: "i-lucide-book-user",
-    active: route.path.startsWith("/contact"),
-  },
-]);
+    label: 'Kontakt',
+    to: '/contact',
+    icon: 'i-lucide-book-user',
+    active: route.path.startsWith('/contact')
+  }
+])
 
 const variants: {
-  [k: string]: VariantType | ((custom: unknown) => VariantType);
+  [k: string]: VariantType | ((custom: unknown) => VariantType)
 } = {
   normal: {
     rotate: 0,
     y: 0,
-    opacity: 1,
+    opacity: 1
   },
   close: (custom: unknown) => {
-    const c = custom as number;
+    const c = custom as number
     return {
       rotate: c === 1 ? 45 : c === 3 ? -45 : 0,
       y: c === 1 ? 6 : c === 3 ? -6 : 0,
       opacity: c === 2 ? 0 : 1,
       transition: {
-        type: "spring",
+        type: 'spring',
         stiffness: 260,
-        damping: 20,
-      },
-    };
-  },
-};
+        damping: 20
+      }
+    }
+  }
+}
 </script>

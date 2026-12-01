@@ -22,7 +22,7 @@
     --ui-text-highlighted: var(--text-dimmed);
     --tw-ring-color: var(--border);
 
-    --header-bg: rgba(7, 42, 108, 1);
+    --header-bg: rgba(7, 42, 108, 0.75);
 
     --text-muted: #b3bed4;
     --text-dimmed: #b3bed4;
@@ -43,11 +43,23 @@
     --ui-text-highlighted: var(--text-dimmed);
     --tw-ring-color: var(--border);
 
-    --header-bg: rgba(7, 42, 108, 1);
+    --header-bg: rgba(7, 42, 108, 0.75);
 
     --text-muted: #b3bed4;
     --text-dimmed: #b3bed4;
     --border: #202127;
     --separator: #b3bed4;
+  }
+
+  .dark .glass-header {
+    background: var(--header-bg) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  }
+
+  .glass-header {
+    background: var(--header-bg) !important;
+    backdrop-filter: blur(4px) !important;
+    -webkit-backdrop-filter: blur(4px) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06) !important;
   }
 }

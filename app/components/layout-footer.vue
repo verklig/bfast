@@ -6,6 +6,6 @@
       </p>
     </template>
 
-    <template #right></template>
+    <template #right />
   </UFooter>
 </template>
