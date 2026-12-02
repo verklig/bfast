@@ -1,6 +1,7 @@
 <template>
   <UHeader
-    class="glass-header"
+    class="glass-header h-18! lg:h-32!"
+    :class="{ 'compact-header': !isAtTop }"
     :ui="{ root: 'glass-header text-(--header-text)!',
            content: '',
            header: 'glass-header' }"
@@ -10,7 +11,7 @@
         <img
           src="/logotype.svg"
           alt="Blohm Fastighets AB"
-          class="w-60 text-white"
+          class="text-white h-10 lg:h-18"
         >
       </NuxtLink>
     </template>
@@ -29,6 +30,13 @@
       />
 
       <UColorModeSwitch :ui="{ base: 'cursor-pointer' }" />
+
+      <USeparator
+        size="sm"
+        orientation="vertical"
+        class="h-6 mx-3.5 lg:hidden"
+        :ui="{ border: 'border-(--separator) rounded-xs' }"
+      />
     </template>
 
     <template #toggle="{ open, toggle, ui }">
@@ -151,4 +159,21 @@ const variants: {
     }
   }
 }
+
+const isAtTop = ref(true)
+
+function handleScroll() {
+  setTimeout(() => {
+    isAtTop.value = window.scrollY === 0
+  }, 200)
+}
+
+onMounted(() => {
+  handleScroll()
+  window.addEventListener('scroll', handleScroll, { passive: true })
+})
+
+onUnmounted(() => {
+  window.removeEventListener('scroll', handleScroll)
+})
 </script>

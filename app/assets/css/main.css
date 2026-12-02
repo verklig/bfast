@@ -10,7 +10,6 @@
     color-scheme: light;
 
     /* nuxt ui overrides */
-    --ui-header-height: 8rem;
     --ui-radius: 0.25rem;
     --ui-container: 80rem;
     --ui-primary: #ffffff;
@@ -43,8 +42,6 @@
     --ui-text-highlighted: var(--text-dimmed);
     --tw-ring-color: var(--border);
 
-    --header-bg: rgba(7, 42, 108, 0.75);
-
     --text-muted: #b3bed4;
     --text-dimmed: #b3bed4;
     --border: #202127;
@@ -58,8 +55,22 @@
 
   .glass-header {
     background: var(--header-bg) !important;
-    backdrop-filter: blur(4px) !important;
-    -webkit-backdrop-filter: blur(4px) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
     border-bottom: 1px solid rgba(0, 0, 0, 0.06) !important;
+    transition: height 0.3s ease, padding 0.3s ease !important;
+
+    img {
+      transition: height 0.3s ease !important;
+      height: 4.5rem !important;
+    }
+
+    &.compact-header {
+      height: 4.5rem !important;
+
+      img {
+        height: 2.5rem !important;
+      }
+    }
   }
 }
