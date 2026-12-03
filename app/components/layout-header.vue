@@ -1,6 +1,6 @@
 <template>
   <UHeader
-    class="glass-header h-18! lg:h-32!"
+    class="glass-header h-18"
     :class="{ 'compact-header': !isAtTop }"
     :ui="{ root: 'glass-header text-(--header-text)!',
            content: '',

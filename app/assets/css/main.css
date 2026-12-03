@@ -58,7 +58,12 @@
     backdrop-filter: blur(16px) !important;
     -webkit-backdrop-filter: blur(16px) !important;
     border-bottom: 1px solid rgba(0, 0, 0, 0.06) !important;
+  }
+
+  @media (min-width: 1024px) {
+  .glass-header {
     transition: height 0.3s ease, padding 0.3s ease !important;
+    height: 8rem !important;
 
     img {
       transition: height 0.3s ease !important;
@@ -73,4 +78,5 @@
       }
     }
   }
+}
 }
