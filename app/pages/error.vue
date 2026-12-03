@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { NuxtError } from '#app'
+/* import type { NuxtError } from '#app'
 
 const props = defineProps<{
   error: {
@@ -7,10 +7,10 @@ const props = defineProps<{
     statusMessage: 'Page not found'
     message: 'The page you are looking for does not exist.'
   }
-}>()
+}>() */
 </script>
 
-<template>
+<!-- <template>
   <UApp>
     <UHeader />
 
@@ -18,4 +18,4 @@ const props = defineProps<{
 
     <UFooter />
   </UApp>
-</template>
+</template> -->
