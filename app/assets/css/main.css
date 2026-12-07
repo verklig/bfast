@@ -10,6 +10,7 @@
     color-scheme: light;
 
     /* nuxt ui overrides */
+    --ui-header-height: 4.5rem;
     --ui-radius: 0.25rem;
     --ui-container: 80rem;
     --ui-primary: #ffffff;
