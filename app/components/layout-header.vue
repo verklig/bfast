@@ -7,7 +7,7 @@
            header: 'glass-header' }"
   >
     <template #left>
-      <NuxtLink to="/home">
+      <NuxtLink to="/">
         <img
           src="/logotype.svg"
           alt="Blohm Fastighets AB"
@@ -113,9 +113,9 @@ const route = useRoute()
 const items = computed<NavigationMenuItem[]>(() => [
   {
     label: 'Hem',
-    to: '/home',
+    to: '/',
     icon: 'i-lucide-house',
-    active: route.path.startsWith('/home')
+    active: route.path.includes('/') && !route.path.startsWith('/real-estates') && !route.path.startsWith('/staff') && !route.path.startsWith('/contact')
   },
   {
     label: 'Fastigheter',
