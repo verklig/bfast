@@ -1,5 +1,9 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
+  app: {
+    baseURL: '/bfast/'
+  },
+
   modules: [
     '@nuxt/eslint',
     '@nuxt/ui'
@@ -24,9 +28,5 @@ export default defineNuxtConfig({
         braceStyle: '1tbs'
       }
     }
-  },
-
-  app: {
-    baseURL: '/bfast/'
   }
 })
