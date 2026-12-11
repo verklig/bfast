@@ -1,8 +1,5 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  app: {
-    baseURL: '/bfast/'
-  },
 
   modules: [
     '@nuxt/eslint',
@@ -11,6 +8,10 @@ export default defineNuxtConfig({
 
   devtools: {
     enabled: true
+  },
+  
+  app: {
+    baseURL: '/bfast/'
   },
 
   css: ['~/assets/css/main.css'],
