@@ -40,3 +40,6 @@ coverage/
 .env
 .env.*
 !.env.example
+
+# Test file
+test.vue

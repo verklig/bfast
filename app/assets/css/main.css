@@ -1,8 +1,9 @@
 @import "tailwindcss";
 @import "@nuxt/ui";
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
 
 @theme static {
-  --font-sans: 'Public Sans', sans-serif;
+  --font-sans: 'Josefin Sans', 'Public Sans', sans-serif;
 }
 
 @layer base {
@@ -62,22 +63,22 @@
   }
 
   @media (min-width: 1024px) {
-  .glass-header {
-    transition: height 0.3s ease, padding 0.3s ease !important;
-    height: 8rem !important;
-
-    img {
-      transition: height 0.3s ease !important;
-      height: 4.5rem !important;
-    }
-
-    &.compact-header {
-      height: 4.5rem !important;
+    .glass-header {
+      transition: height 0.3s ease, padding 0.3s ease !important;
+      height: 8rem !important;
 
       img {
-        height: 2.5rem !important;
+        transition: height 0.3s ease !important;
+        height: 4.5rem !important;
+      }
+
+      &.compact-header {
+        height: 4.5rem !important;
+
+        img {
+          height: 2.5rem !important;
+        }
       }
     }
   }
-}
 }

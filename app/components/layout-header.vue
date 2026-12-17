@@ -19,7 +19,7 @@
     <template #right>
       <UNavigationMenu
         :items="items"
-        :ui="{ list: 'gap-3.5 hidden lg:flex' }"
+        :ui="{ list: 'gap-3.5 hidden lg:flex', linkLabel: 'pt-1' }"
       />
 
       <USeparator
